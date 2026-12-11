@@ -1,60 +1,74 @@
-# 이승연 (Seungyeon Lee)
+# 이승연 | Seungyeon Lee
 
-> **Sogang University, Department of Artificial Intelligence (3rd year)**
-> NLP · LLM Systems 
-> 신뢰성 있고 안전한 AI 시스템 설계에 관심이 있습니다.
+**Sogang University · B.S. in Artificial Intelligence (in progress)**
 
-📫 **jjulie2005@gmail.com**
+Applied AI · LLM Systems · Robotics & Reinforcement Learning
 
----
+AI 모델을 실제 문제에 적용하고, 정량적 실험을 통해 성능과 한계를 검증하는 데 관심이 있습니다.
 
-## 관심 영역 (Areas of Interest)
-
-- **LLM 신뢰성 / Reliability** — Hallucination 방지, grounding, 출력 검증
-- **AI Safety** — Operational guardrails, content safety, ethical design
-- **Domain-specific NLP** — 한국어 NLP, 도메인 지식 + 메트릭 설계
-
-프로젝트마다 *hallucination 방지·data privacy·guardrails* 같은 요소를 시스템 설계 단계부터 함께 고민합니다.
+[Email](mailto:jjulie2005@gmail.com)
 
 ---
 
-## 대표 프로젝트 (Featured Projects)
+## Featured Projects
 
-### 🏃 [SquatPT-LLM-Chatbot](https://github.com/leejulie05/SquatPT-LLM-Chatbot)
-**Multimodal AI Personal Trainer** — Custom LSTM (자세 분류) + GPT-4o (피드백 챗봇).
-의료·프라이버시·운영 측면 *Ethics & Safety 가드레일*을 시스템 설계 단계부터 포함.
+### 01. [Dynamic LIBERO v2 — Frozen VLA Policy Evaluation](https://github.com/reinforcementlearning-project/steer-frozen-vla)
 
-`PyTorch` `LSTM` `MediaPipe` `GPT-4o` `Streamlit` `Prompt Engineering`
+**Robotics · Reinforcement Learning | 2026**
 
-### 📋 [Recruitment Eval System](https://github.com/leejulie05/recruitment-eval-system)
-정부출연연구기관(STEPI) 의뢰로 단독 구현한 채용 자기소개서 분석 NLP 시스템.
-온프레미스 환경에서 Qwen3-14B + RAG로 hallucination 방지·grounding 설계.
-*(코드 비공개, 방법론 정리)*
+동적 물체 위치 교란 환경에서 고정된 SmolVLA 정책을 강화학습으로 보정하는 2인 팀 프로젝트.
 
-`Qwen3-14B` `jina-embeddings-v3` `RAG` `Korean NLP` `On-Premise LLM`
+- MuJoCo 기반 교란 환경 구축 및 행동 공간 Residual-SAC 구현 담당
+- 3개 학습 시드에서 4cm 교란 시 평균 성공률 **47.0% → 53.8%** 관측
+- 무학습 잔차 대조군 1,350 에피소드 평가 및 교란 방향·시점별 일반화, 정책 실패 원인 분석
 
-###  [KoMED — Korean Medical CoT Distillation & Counterfactual Faithfulness Filter](https://github.com/AITEAM444/KoMEDMCQA_CoT)
-DeepSeek-R1 교사로 KorMedMCQA train 에 long-CoT(reasoning) trace 를 생성하고, **반사실 추론 충실성 필터(Inverse-MATCHA)**로 "답을 바꿔도 똑같이 그럴듯하게 정당화하는 사후합리화 CoT"를 걸러낸 뒤 Qwen3-8B student(LoRA)를 학습·평가
+`PyTorch` `SmolVLA` `SAC` `MuJoCo` `LIBERO`
 
+[Project Report (PDF)](https://github.com/reinforcementlearning-project/steer-frozen-vla/blob/main/docs/ainstein-project-report.pdf) · [Model Checkpoints](https://github.com/reinforcementlearning-project/steer-frozen-vla/releases)
+
+### 02. [KoMED — Counterfactual CoT Filtering](https://github.com/AITEAM444/KoMEDMCQA_CoT)
+
+**LLM Research | KSC 2026 Poster (Accepted) · Co-first Author**
+
+한국어 의료 질의응답을 위한 추론 데이터 정제 및 지식 증류 연구.
+
+- 반사실 정당화 강도 차이(Counterfactual Gap)를 활용한 사후합리화 CoT 탐지
+- 범용 LLM Judge 및 크기 통제군을 포함한 비교 실험, Qwen3-8B LoRA 학습·평가
+
+`DeepSeek-R1` `Qwen3-8B` `LoRA` `CoT Distillation` `LLM Evaluation`
+
+### 03. [SquatPT — AI Personal Trainer](https://github.com/leejulie05/SquatPT-LLM-Chatbot)
+
+**Computer Vision · Multimodal AI | Team Project**
+
+영상 기반 스쿼트 자세 평가 및 자연어 피드백 서비스.
+
+- 관절 좌표 기반 시계열 데이터 처리 및 LSTM 자세 평가 모델 설계·구현
+- Random Forest, XGBoost, LSTM, ViT 비교 및 GPT-4o 피드백 서비스 통합
+
+`PyTorch` `LSTM` `MediaPipe` `GPT-4o` `Streamlit`
 
 ---
 
-## Tech Stack
+## Industry Experience
 
-**Languages**: Python · C
-**ML / NLP**: PyTorch · Transformers · LangChain · sentence-transformers · scikit-learn
-**LLM**: Prompt Engineering · RAG · fine-tuning · LoRA
-**Data**: pandas · numpy · matplotlib · MediaPipe
-**Tools**: Streamlit · Jupyter · Git
+**STEPI — Recruitment Evaluation System**
 
----
+- 온프레미스 LLM 기반 채용 평가 및 맞춤 면접 질문 생성 워크플로우 개발
+- 임베딩, RAG 및 생성 결과 검증 모듈 설계·구현
+- 기관 소유 코드 및 데이터는 비공개
 
-## About me (English)
+**LG CNS — Robot Teleoperation**
 
-3rd-year undergraduate at Sogang University, Department of Artificial Intelligence.
+- HR-DAgger 기반 실제 로봇 시연 데이터 수집 및 신규 인턴 교육
+- 로봇 데이터 수집 자동화 워크플로우 제안 및 LG CNS CTO 대상 발표
 
-Interested in **NLP, LLM systems, and AI Safety**, with a focus on building *reliable AI systems* — incorporating hallucination prevention, data privacy, and operational guardrails into system design from the start.
+## Technical Skills
 
-Recent work spans on-premise NLP pipelines for government recruitment evaluation, multimodal AI coaching with embedded safety guardrails, and custom-metric design for cultural data mining.
-
-📫 [jjulie2005@gmail.com](mailto:jjulie2005@gmail.com)
+| Area | Tools & Methods |
+| --- | --- |
+| Programming | Python, C, Git |
+| AI / ML | PyTorch, Transformers, scikit-learn |
+| LLM Systems | RAG, Prompt Engineering, LLM Evaluation |
+| Robotics / RL | ROS2 |
+| Applications | FastAPI, Streamlit |
