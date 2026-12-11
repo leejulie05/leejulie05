@@ -6,7 +6,7 @@ Applied AI · LLM Systems · Robotics & Reinforcement Learning
 
 AI 모델을 실제 문제에 적용하고, 정량적 실험을 통해 성능과 한계를 검증하는 데 관심이 있습니다.
 
-[Email](mailto:jjulie2005@gmail.com)
+[Email :jjulie2005@gmail.com]
 
 ---
 
