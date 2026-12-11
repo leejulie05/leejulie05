@@ -53,7 +53,7 @@ AI 모델을 실제 문제에 적용하고, 정량적 실험을 통해 성능과
 ## Industry Experience
 
 **STEPI — Recruitment Evaluation System**
-
+[Project Presentation (Google Slides)](https://docs.google.com/presentation/d/1bZjpe9NoG3mnYgVFAgIVYthegs8rxKE5qQbefWeqrQ4/edit?usp=drivesdk)
 - 온프레미스 LLM 기반 채용 평가 및 맞춤 면접 질문 생성 워크플로우 개발
 - 임베딩, RAG 및 생성 결과 검증 모듈 설계·구현
 - 기관 소유 코드 및 데이터는 비공개
